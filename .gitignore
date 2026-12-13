@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Local output and personal work (not part of the repo)
+exports/
+projects/*
+!projects/demo_M2500T_Exodus_FLIGHT02.psproj
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+
+# Never commit secrets (API keys live in %APPDATA%/PropSuite/settings.json)
+.env
+settings.json

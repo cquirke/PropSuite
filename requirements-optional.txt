@@ -1,0 +1,3 @@
+# Optional engines - PropSuite switches these features off if they are missing.
+rocketpy>=1.10        # 6-DOF trajectory comparison
+rocketcea>=1.2        # NASA CEA thermochemistry ("CEA: fill k, T, M" on the motor page)

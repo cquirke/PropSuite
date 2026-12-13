@@ -1,0 +1,9 @@
+* text=auto
+*.bat text eol=crlf
+*.ric text
+*.psproj binary
+*.ork binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.docx binary
