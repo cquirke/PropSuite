@@ -1,12 +1,9 @@
 # PropSuite — Team Propulsion Workbench
 
-> ⚠️ **Version 0 — rough prototype (build 0.3).** A concept for the team to react to, not a finished tool.
-> Expect bugs, placeholder values and first-order models. Nothing in it is validated, and no result should be used
-> for a go/no-go decision. **Your feedback is the point of this release.**
+> **Version 0 — rough prototype (build 0.3).**
+> **Your feedback is the point of this release.**
 
-PropSuite is the propulsion piece of our **digital twin**. CAD, Ansys, MATLAB and Excel stay where they are; PropSuite
-is where their propulsion numbers meet our flight data, to answer one question: **how close did the motor we flew
-come to the motor we predicted, and why?**
+Meant to be a part of our Digital Twin
 
 **Why:** everything in one place (motor, vehicle, every flight log, notes, assumptions in one project file) ·
 propulsion vs flight performance with PASS/FAIL · observe and simulate the motor (openMotor engine built in,
@@ -35,8 +32,7 @@ Make a free key at **OpenRouter** (<https://openrouter.ai/keys>, recommended) or
 (<https://aistudio.google.com/apikey>). In PropSuite: **Help → Preferences → AI provider**, paste the key,
 **Test connection and list models**, **Save**.
 
-Keys stay on your computer (`%APPDATA%\PropSuite\settings.json`), never in project files or the repo. **Never post a
-key in a chat, an issue or a commit.** Free tiers have daily limits (OpenRouter: 50 requests/day). The AI explains,
+Keys stay on your computer (`%APPDATA%\PropSuite\settings.json`), never in project files or the repo. Free tiers have daily limits (OpenRouter: 50 requests/day). The AI explains,
 reviews pages and drafts reports — **it can never change your inputs**, only point you to the field ("Take me there").
 
 ## Trying it out (30–45 minutes)
